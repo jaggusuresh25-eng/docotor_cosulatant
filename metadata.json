@@ -1,0 +1,6 @@
+{
+  "name": "MediConsult",
+  "description": "Book online consultations and physical clinic visits, manage EHR health records, order prescription medicines or lab tests, get 1-click emergency calls, and chat with specialist doctors or our Gemini-powered AI medical assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
